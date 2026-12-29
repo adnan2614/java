@@ -1,0 +1,35 @@
+class Vehicle
+{
+    String brand;
+    int rpm;
+    Vehicle()
+    {
+        System.out.println("No arg - parent");
+    }
+    Vehicle(String brand)
+    {
+        System.out.println("Parameterized 1 parent");
+    }
+    Vehicle(String brand, int rpm)
+    {
+        System.out.println("parameterized 2 parent");
+    }
+}
+class Car extends Vehicle
+{
+    Car()
+    {
+        System.out.println("No arg Child");
+    }
+    Car(String brand,int rpm)
+    {
+        super(brand);
+        System.out.println("Parameterized child");
+    }
+}
+public class Polymorphism {
+    public static void main(String[] args) {
+        Car c1 = new Car();
+        Car c2 = new Car("Adnan",12);
+    }
+}
